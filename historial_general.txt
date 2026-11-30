@@ -1,0 +1,4 @@
+APP02|Tienes dudas sobre Canvas?|6|42.86%
+UBI01|No encuentras tu salon?|5|35.71%
+APP03|Tienes dudas sobre Outlook?|2|14.29%
+PRO03|No sabes como hablar con tu profesor?|1|7.14%
